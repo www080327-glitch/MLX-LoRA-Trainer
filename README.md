@@ -4,7 +4,7 @@
 
 **在 Mac（Apple Silicon）上对 MLX 量化模型进行 LoRA / QLoRA 微调的图形化工具**
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: No Claude 2.0](https://img.shields.io/badge/License-No%20Claude%202.0-red.svg)](LICENSE)
 ![macOS](https://img.shields.io/badge/macOS-15+-blue)
 ![Python](https://img.shields.io/badge/Python-3.12-green)
 ![MLX](https://img.shields.io/badge/MLX-LoRA-orange)
@@ -123,7 +123,7 @@ python mlx_lora_tool.py
 
 ## 📄 许可证
 
-当前版本的自有代码采用 [MITNC-1.0（MIT + No Claude）](LICENSE)。此前版本已授予的 [MIT 权利](LICENSE-LEGACY-MIT) 不变；依赖保留各自许可。
+当前版本的自有代码采用 [No Claude 2.0](LICENSE)。此前版本已授予的 [MIT 权利](LICENSE-LEGACY-MIT) 不变；依赖保留各自许可。
 
 ---
 
